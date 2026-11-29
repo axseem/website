@@ -472,6 +472,15 @@
     <content type="html" xml:base="https://axseem.me/journal">&lt;h1 id=&#34;journal&#34;&gt;journal&lt;/h1&gt;
 &lt;p&gt;&lt;em&gt;Here I put my thoughts into words, daily&lt;/em&gt;&lt;/p&gt;
 &lt;hr/&gt;
+&lt;p&gt;&lt;code&gt;2026-11-29 23:30&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;I&amp;#39;ve ran out of Gemini weekly quota today. It&amp;#39;s 4 days until it will reset. Now as I&amp;#39;ve tasted how much more efficient it is to use frontier model to orchestrate swarms of DeepSeek models, it&amp;#39;s a bit difficult to go back to doing development only with DeepSeek.&lt;/p&gt;
+&lt;p&gt;I&amp;#39;ve decided to buy Claude subscription this evening. Genuinely the main things that were holding me back were the hostile decisions by Anthropic towards their users (e.g. making Claude sabotage ML research tasks, and forbidding reverse engineering with their models), and the lack of support of third-party harnesses with subscription. But I&amp;#39;ve weighted everything, and I decided that it&amp;#39;s still worth it, especially as Opus 5.6 is coming soon, and its results so far seems crazy impressive.&lt;/p&gt;
+&lt;p&gt;That makes it my third active AI subscription. Currently I have Opencode Go for 10$, Gemini Pro for 25$ and Claude Pro for 24$ which is 59$ total. I think it brings me a lot of value, and I suspect it&amp;#39;s a much better deal than 100$ subscription on a single provide, as I pay less, and get a lot more variety, plus DeepSeek V4.1 Flash it insanely cheap while being super solid for sub-agent roles, which allows to extent the quota of frontier models for a much longer time, while have rather a comparable quality, and often better.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;read books: 20 min&lt;/li&gt;
+&lt;li&gt;weight: 71.2 kg&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr/&gt;
 &lt;p&gt;&lt;code&gt;2026-11-28 23:52&lt;/code&gt;&lt;/p&gt;
 &lt;p&gt;I&amp;#39;ve been working on lever lang today. We&amp;#39;ve also been in IKEA with Aray again to buy an articulated lamp for the table.&lt;/p&gt;
 &lt;ul&gt;
