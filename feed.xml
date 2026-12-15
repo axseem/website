@@ -472,6 +472,14 @@
     <content type="html" xml:base="https://axseem.me/journal">&lt;h1 id=&#34;journal&#34;&gt;journal&lt;/h1&gt;
 &lt;p&gt;&lt;em&gt;Here I put my thoughts into words, daily&lt;/em&gt;&lt;/p&gt;
 &lt;hr/&gt;
+&lt;p&gt;&lt;code&gt;2026-12-15 21:11&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;I got DeepSeek V4.1 Flash without quantization running at 15 tok/s decode on my Strix Halo today! If I had faster SSD drives, it would likely be possible to achieve 25-30 tok/s, and then in hits VRAM throughput limit. It&amp;#39;s unbelievable, considering the model&amp;#39;s weights without engram table are ~307 GB in size. I remember a few months ago I was trying to run newly released Qwen 3.8 27B on my job MacBook M4 Max 36GB and hardly getting 10-12 tok/s decode.&lt;/p&gt;
+&lt;p&gt;Today I plan to get in bed before 23:00, because yesterday I underslept again (slept for about 6 hours), and felt absolutely terrible in the morning. I&amp;#39;m regressing on this front so far.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;read books: 20 min&lt;/li&gt;
+&lt;li&gt;weight: 67.5 kg&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr/&gt;
 &lt;p&gt;&lt;code&gt;2026-12-14 22:17&lt;/code&gt;&lt;/p&gt;
 &lt;p&gt;I&amp;#39;ve been sleeping for a bit less than 5 hours last night. I&amp;#39;ve promised that I&amp;#39;ll make &lt;a href=&#34;https://lever.technology/harness&#34;&gt;lever harness&lt;/a&gt; repo public, and so I was sitting at night, polishing everything I could run into before publishing repo. I&amp;#39;ve decided to not yet tag the v0.1.0 though, and to not announce it everywhere, as I believe it still needs a bit of work. From now I&amp;#39;ll just do that work in public.&lt;/p&gt;
 &lt;p&gt;Also I&amp;#39;ve been trying new DeepSeek V4.1 Flash 1214 this whole evening. So far it feels amazing. Especially the way it writes now, seems to be a ton more pleasant to read.&lt;/p&gt;
